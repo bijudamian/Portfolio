@@ -133,16 +133,7 @@ export default function Contact() {
               </div>
             </a>
 
-            {/* Hugging Face Card */}
-            <a href="https://huggingface.co/bijuox" target="_blank" rel="noreferrer" className="flex items-center gap-4 p-4 rounded-xl glass bg-[rgba(255,255,255,0.02)] border border-white/5 hover:border-[#FFD21E]/50 hover:shadow-[0_0_15px_rgba(255,210,30,0.2)] transition-all group" onMouseEnter={() => audio.playHover()}>
-              <div className="w-10 h-10 shrink-0 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#FFD21E]/20 transition-colors grayscale group-hover:grayscale-0">
-                <span className="text-xl leading-none">🤗</span>
-              </div>
-              <div className="flex flex-col overflow-hidden">
-                <span className="text-xs text-gray-500 font-medium">{t('contact.labels.hfCard') || 'Hugging Face'}</span>
-                <span className="font-mono text-sm text-gray-300 group-hover:text-white truncate">@bijuox</span>
-              </div>
-            </a>
+
           </div>
 
           <div className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white/5 border border-white/10 glass max-w-max relative overflow-hidden group">
