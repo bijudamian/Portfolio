@@ -20,7 +20,7 @@ export const translations: Record<LangCode, any> = {
     nav: { work: 'Work', skills: 'Skills', about: 'About', certs: 'Certs', contact: 'Contact', available: 'Available', coding: 'probably coding rn' },
     name: { first: 'BIJU', last: 'DAMIAN' },
     hero: {
-      tags: 'Full-Stack Engineer × AI/ML Builder × SaaS Founder',
+      tags: 'engineer · builds with ai · ships fast',
       types: ["Building production AI systems.", "Training LLMs.", "Shipping RAG pipelines.", "Fine-tuning models.", "Freelance."],
       workBtn: 'See My Work',
       term: { whoami: 'whoami', stack: 'stack --list', current: 'current', proj: 'projects --count', status: 'status', open: '✓ Open to opportunities', building: '→ Freelance AI/ML Engineer', projCnt: '→ 8 shipped, 3 RAG Pipelines' }
@@ -28,7 +28,7 @@ export const translations: Record<LangCode, any> = {
     section: {
       work: 'Selected Work',
       skills: 'Tech DNA',
-      about: 'The Mind Behind The Code',
+      about: 'who is this guy',
       timeline: 'The Journey',
       certsLabel: 'VERIFIED CREDENTIALS',
       certsTitle: 'Licenses & Certifications',
@@ -45,8 +45,8 @@ export const translations: Record<LangCode, any> = {
     about: {
       loc: 'Chennai, India',
       stats: ['Projects Shipped', 'SkillStacks Users', 'RAG Pipelines'],
-      p1: "I'm a Full-Stack Engineer and AI/ML Builder currently **Freelancing**, building production LLM systems and AI applications. I'm pursuing my B.E. in Computer Science at Sathyabama Institute of Science & Technology, Chennai (2023–2027).",
-      p2: "I work across the full stack — from Next.js frontends and Node.js APIs to Python ML pipelines, RAG systems, and fine-tuning models. I care deeply about shipping code that **works flawlessly**, **looks beautiful**, and **solves real problems**.",
+      p1: "I build things — full-stack apps, AI systems, whatever needs to exist. Currently <strong>freelancing</strong> and studying CS at Sathyabama, Chennai (2023–2027). Most of my time goes into shipping stuff that actually works.",
+      p2: "I float between <strong>Next.js</strong> frontends, <strong>Python</strong> ML pipelines, RAG systems, and fine-tuning models. Not married to any stack — I just pick whatever gets the job done. If it ships and people use it, I'm happy.",
       tags: ['Open to internships', 'Open to full-time', 'Available for freelance']
     },
     certs: {

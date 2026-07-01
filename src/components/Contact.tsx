@@ -64,12 +64,8 @@ export default function Contact() {
         setStatus('error');
       });
     } else {
-      // Fallback
-      setTimeout(() => {
-        setStatus('success');
-        audio.playSuccess();
-        setFormData({ name: '', email: '', subject: 'Job Opportunity', message: '' });
-      }, 1000);
+      console.error('EmailJS SDK not loaded');
+      setStatus('error');
     }
   };
 
