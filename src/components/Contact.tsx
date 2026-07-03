@@ -16,10 +16,14 @@ export default function Contact() {
 
   const MAX_CHARS = 500;
 
+  const EMAILJS_SERVICE_ID = 'service_0lgiajf';
+  const EMAILJS_TEMPLATE_ID = 'template_uhxb9am';
+  const EMAILJS_PUBLIC_KEY = '52irOaqqxNXy804xF';
+
   useEffect(() => {
     if (typeof window !== 'undefined' && (window as any).emailjs) {
       (window as any).emailjs.init({
-        publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+        publicKey: EMAILJS_PUBLIC_KEY,
       });
     }
   }, []);
@@ -47,8 +51,8 @@ export default function Contact() {
     
     if (typeof window !== 'undefined' && (window as any).emailjs) {
       (window as any).emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
         {
           from_name: formData.name,
           reply_to: formData.email,
